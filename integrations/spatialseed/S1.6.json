@@ -1,0 +1,10 @@
+{
+  "version": "S1.6",
+  "status": "experimental",
+  "spatialseed_commit": "150acccd2f79485ff8e3d03ca1bf651d2ad03921",
+  "rd_universao_commit": "60df2e6a4105f5b1efa082b1ce2b8121e547d259",
+  "glb_sha256": "9a7851d45719d35b374c28667cb746092892af34c90ba23efb66e70aafcf315b",
+  "glb_bytes": 1789992,
+  "entry": "apps/gamebras-s15/index.html",
+  "limitations": "Animation quality pending; browser startup and humanoid confirmed locally by user."
+}
